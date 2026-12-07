@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Clockwork Lighthouse — a point-and-click adventure</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070a14;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #game {
+    width: min(1280px, 100vw);
+    height: auto;
+    aspect-ratio: 1280 / 800;
+    display: block;
+    background: #0b1030;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.8);
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800" aria-label="The Clockwork Lighthouse, a point-and-click adventure game"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
